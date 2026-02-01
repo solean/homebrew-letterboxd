@@ -3,7 +3,7 @@ cask "letterboxd" do
   name "letterboxd"
   desc "Terminal client for Letterboxd"
   homepage "https://github.com/solean/letterboxd-tui"
-  version "0.0.1"
+  version "0.0.2"
 
   livecheck do
     skip "Auto-generated on release."
@@ -15,12 +15,12 @@ cask "letterboxd" do
     on_intel do
       url "https://github.com/solean/letterboxd-tui/releases/download/v#{version}/letterboxd_#{version}_darwin_amd64.tar.gz",
         verified: "github.com/solean/letterboxd-tui"
-      sha256 "e7fb4cbd324519bd4dd602ff4fda7ef6c42bcc33c405f7f06b387f3cded6cc6b"
+      sha256 "cbc5ea5d426303d8580b94e042cfe387b9937248c227d6793757e243ffdaa495"
     end
     on_arm do
       url "https://github.com/solean/letterboxd-tui/releases/download/v#{version}/letterboxd_#{version}_darwin_arm64.tar.gz",
         verified: "github.com/solean/letterboxd-tui"
-      sha256 "b860fc81f44128201abdd54c8dd0859bedf24ecf2aedaf90aeded88144ddb52f"
+      sha256 "82f8bf3996a39ba9ba64027eca95d703f8ce3d119144da2dda30a06a0ddd069d"
     end
   end
 
@@ -28,12 +28,12 @@ cask "letterboxd" do
     on_intel do
       url "https://github.com/solean/letterboxd-tui/releases/download/v#{version}/letterboxd_#{version}_linux_amd64.tar.gz",
         verified: "github.com/solean/letterboxd-tui"
-      sha256 "3bb6da4a3cfa322412580fe99c00c0e0934cfaa60be37191dfc9c1df36c2524a"
+      sha256 "ca16538eede32612d4902df0cef5a4e4ddc04bccebd966341d655f7edaf64e58"
     end
     on_arm do
       url "https://github.com/solean/letterboxd-tui/releases/download/v#{version}/letterboxd_#{version}_linux_arm64.tar.gz",
         verified: "github.com/solean/letterboxd-tui"
-      sha256 "15e572f39d8bf98748986654a2dffb633951136454c11885d67f87c5f7e3b11e"
+      sha256 "55548aac7368f83bff19bb6d451a337dde40fffcf21c55e693df0966254b4acb"
     end
   end
 
